@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/klu2300031662/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/klu2300031662/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/klu2300031662/LeetCode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [2256-minimum-average-difference](https://github.com/klu2300031662/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/klu2300031662/LeetCode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/klu2300031662/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/klu2300031662/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/klu2300031662/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/klu2300031662/LeetCode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [2256-minimum-average-difference](https://github.com/klu2300031662/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/klu2300031662/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
 |  |
