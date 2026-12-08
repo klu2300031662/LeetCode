@@ -19,7 +19,6 @@ class Solution {
             if(prefixCnt != 0){
                 rightAvg = prefixSum / prefixCnt;
             }
-            System.out.println(sum+" "+prefixSum);
             long temp = Math.abs(leftAvg - rightAvg);
             if(temp < minAvgDiff){
                 minAvgDiff = temp;
