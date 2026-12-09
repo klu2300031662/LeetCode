@@ -2,8 +2,8 @@
 select distinct num as ConsecutiveNums
 from(
     select num,
-    lag(num, 1) over (order by id) as prev1,
-    lag(num, 2) over (order by id) as prev2
+    lead(num, 1) over (order by id) as prev1,
+    lead(num, 2) over (order by id) as prev2
     from Logs
 )t
 where num = prev1 and prev1 = prev2;
