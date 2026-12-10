@@ -8,7 +8,7 @@ where (product_id, change_date) in (
     group by product_id
 )
 
-union 
+union
 
 select product_id, 10 as price
 from Products
