@@ -1,20 +1,17 @@
 # Write your MySQL query statement below
-with queueWithTotalWeight as (
-    select *, sum(weight) over(order by turn) as total_weight
+with fun as(
+    select *, sum(weight) over (order by turn) as total_weight
     from Queue
 ),
 
-limitedQueue as(
+rev as(
     select *
-    from queueWithTotalWeight
+    from fun
     where total_weight <= 1000
     order by total_weight desc
 )
 
 select person_name
-from limitedQueue
+from rev
 limit 1;
-
-
-
 
