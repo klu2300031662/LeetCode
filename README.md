@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0806-number-of-lines-to-write-string](https://github.com/klu2300031662/LeetCode/tree/master/0806-number-of-lines-to-write-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/klu2300031662/LeetCode/tree/master/0821-shortest-distance-to-a-character) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/klu2300031662/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/klu2300031662/LeetCode/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/klu2300031662/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/klu2300031662/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/klu2300031662/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/klu2300031662/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/klu2300031662/LeetCode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/klu2300031662/LeetCode/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [2256-minimum-average-difference](https://github.com/klu2300031662/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/klu2300031662/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
