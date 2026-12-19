@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1422-maximum-score-after-splitting-a-string](https://github.com/klu2300031662/LeetCode/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/klu2300031662/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/klu2300031662/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/klu2300031662/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/klu2300031662/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/klu2300031662/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/klu2300031662/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/klu2300031662/LeetCode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1652-defuse-the-bomb](https://github.com/klu2300031662/LeetCode/tree/master/1652-defuse-the-bomb) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/klu2300031662/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/klu2300031662/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/klu2300031662/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/klu2300031662/LeetCode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/klu2300031662/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0821-shortest-distance-to-a-character](https://github.com/klu2300031662/LeetCode/tree/master/0821-shortest-distance-to-a-character) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/klu2300031662/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/klu2300031662/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/klu2300031662/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
