@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/klu2300031662/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/klu2300031662/LeetCode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1652-defuse-the-bomb](https://github.com/klu2300031662/LeetCode/tree/master/1652-defuse-the-bomb) |
+| [1701-average-waiting-time](https://github.com/klu2300031662/LeetCode/tree/master/1701-average-waiting-time) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/klu2300031662/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/klu2300031662/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/klu2300031662/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/klu2300031662/LeetCode/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/klu2300031662/LeetCode/tree/master/0657-robot-return-to-origin) |
+| [1701-average-waiting-time](https://github.com/klu2300031662/LeetCode/tree/master/1701-average-waiting-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/klu2300031662/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/klu2300031662/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/klu2300031662/LeetCode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
