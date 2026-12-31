@@ -222,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/klu2300031662/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/klu2300031662/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
